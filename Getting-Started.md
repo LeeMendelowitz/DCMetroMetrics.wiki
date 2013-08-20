@@ -13,3 +13,8 @@ Next, you should update the keys.py file with the keys you'd like to use.
 
 ### Install package dependencies.
 The package dependencies are listed in the [setup.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/setup.py#L11). 
+
+You can install these dependencies in one shot:
+>
+   sudo python setup.py install
+
