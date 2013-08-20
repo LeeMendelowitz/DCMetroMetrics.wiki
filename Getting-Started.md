@@ -25,6 +25,7 @@ You can install these dependencies in one shot:
 DC Metro Metrics uses MongoDB as its database. Instructions on installing MongoDB can be found [here](http://docs.mongodb.org/manual/installation/).
 
 ### Import Data.
-You can download the latest DC Metro Metrics data by running this utility script:
+You can download the latest DC Metro Metrics data by running this utility script.
+This requires that an instance of [mongod](http://docs.mongodb.org/manual/reference/program/mongod/) is running locally.
 >
    python utils/importData.py
