@@ -1,4 +1,3 @@
-
 ***
 
 ### Overview
@@ -43,3 +42,14 @@ If thew Weather Underground Key is not provided, then default temperatures will 
 
 ### Server App
  * No API Key requirements
+
+***
+
+### Setting your API Keys
+
+1. Acquire whichever API keys you need from the [Twitter API](https://dev.twitter.com/), [WMATA API](http://developer.wmata.com/), and the [Weather Underground API](http://www.wunderground.com/weather/api/).
+2. Copy the template keys file into keys.py:
+`
+cp dcmetrometrics/keys/keys_default.py dcmetrometrics/keys/keys.py.
+`
+
