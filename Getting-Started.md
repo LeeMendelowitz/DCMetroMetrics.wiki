@@ -30,9 +30,7 @@ This will place the webpages in the data/webpages directory.
 ### Run the Local Web Server
 > python serverApp.py
 
-Open a web browser and visit http://localhost:8080/. Hopefully you see the DC Metro Metrics homepage!
-
-
+Open a web browser and visit http://localhost:8080/. Congratulations on making it this far!
 ***
 
 ### Setup your API keys (optional)
