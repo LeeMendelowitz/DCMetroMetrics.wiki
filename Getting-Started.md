@@ -9,10 +9,11 @@ Follow these steps to install DC Metro Metrics locally.
 This application uses several API keys. Different parts of the application require different keys.
 First, you must copy the template keys file keys_default.py into keys.py:
 >
-    cd dcmetrometrics/keys
-    cp keys_default.py keys.py
+    cp dcmetrometrics/keys/keys_default.py dcmetrometrics/keys/keys.py
 
 Next, you should update the keys.py file with the keys you'd like to use.
+
+For more information, see the [API Keys](API-Keys) page.
 
 ### Install Python dependencies
 The package dependencies are listed in the [setup.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/setup.py#L11). 
