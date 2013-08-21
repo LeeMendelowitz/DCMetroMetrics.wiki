@@ -1,3 +1,7 @@
+* Overview
+* API Key Requirements
+* Setting your API Keys
+
 ***
 
 ### Overview
@@ -18,7 +22,7 @@ DC Metro Metrics uses several API's to download and post information:
 
 ***
 
-### Key Requirements
+### API Key Requirements
 
 ### Escalator App
 * WMATA API Key (required)
