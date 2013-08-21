@@ -1,6 +1,6 @@
-* [Overview](#overview)
-* API Key Requirements
-* Setting your API Keys
+* [Overview](API-Keys#overview)
+* [API Key Requirements](API-Keys#twitter-api)
+* [Setting your API Keys](API-Keys#setting-your-api-keys)
 
 ***
 
