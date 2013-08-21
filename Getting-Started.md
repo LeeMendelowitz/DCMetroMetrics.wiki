@@ -5,16 +5,6 @@ Follow these steps to install DC Metro Metrics locally.
 >
     git clone git@github.com:LeeMendelowitz/DCMetroMetrics.git
 
-### Setup your API keys
-This application uses several API keys. Different parts of the application require different keys.
-First, you must copy the template keys file keys_default.py into keys.py:
->
-    cp dcmetrometrics/keys/keys_default.py dcmetrometrics/keys/keys.py
-
-Next, you should update the keys.py file with the keys you'd like to use.
-
-For more information, see the [API Keys](API-Keys) page.
-
 ### Install Python dependencies
 The package dependencies are listed in the [setup.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/setup.py#L11). 
 
@@ -30,3 +20,32 @@ You can download the latest DC Metro Metrics data by running this utility script
 This requires that an instance of [mongod](http://docs.mongodb.org/manual/reference/program/mongod/) daemon process is running locally.
 >
    python utils/importData.py
+
+### Generate the webpages
+Generate all of the webpages using this utility script:
+>
+    python utils/generateAllWebPages.py
+This will place the webpages in the data/webpages directory.
+
+### Run the Local Web Server
+> python serverApp.py
+
+Open a web browser and visit http://localhost:8080/. Hopefully you see the DC Metro Metrics homepage!
+
+
+***
+
+### Setup your API keys (optional)
+
+This application uses several [API Keys](API-Keys).
+If you are interesting in just working on the website, you can skip this step.
+However, if you want to make contributions to the Elevator App, Escalator App, or HotCar App, you will need to setup an [API Key](API-Keys).
+
+First, you must copy the template keys file keys_default.py into keys.py:
+>
+    cp dcmetrometrics/keys/keys_default.py dcmetrometrics/keys/keys.py
+
+Next, you should update the keys.py file with the keys you'd like to use.
+
+For more information, see the [API Keys](API-Keys) page.
+
