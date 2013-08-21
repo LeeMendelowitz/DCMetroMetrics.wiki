@@ -1,4 +1,4 @@
-* Overview
+* [Overview](#overview)
 * API Key Requirements
 * Setting your API Keys
 
@@ -59,4 +59,3 @@ cp dcmetrometrics/keys/keys_default.py dcmetrometrics/keys/keys.py.
 3. Edit your keys.py file by replacing the `None` values with `str` values.
 
 Remember to keep your keys.py file private.
-
