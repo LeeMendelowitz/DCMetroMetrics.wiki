@@ -2,35 +2,51 @@ DC Metro Metrics is deployed as a web application on [Openshift](http://www.open
 Follow these steps to install DC Metro Metrics locally.
 
 ### Download the source code
+
 >
     git clone git@github.com:LeeMendelowitz/DCMetroMetrics.git
+    cd DCMetroMetrics
 
 ### Install Python dependencies
+
 The package dependencies are listed in the [setup.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/setup.py#L11). 
 
 You can install these dependencies in one shot:
+
 >
    sudo python setup.py install
 
+
 ### Install MongoDB
+
 DC Metro Metrics uses MongoDB as its database. Instructions on installing MongoDB can be found [here](http://docs.mongodb.org/manual/installation/).
 
 ### Import Data
+
 You can download the latest DC Metro Metrics data by running this utility script.
 This requires that an instance of [mongod](http://docs.mongodb.org/manual/reference/program/mongod/) daemon process is running locally.
+
+
 >
    python utils/importData.py
 
+
 ### Generate the webpages
-Generate all of the webpages using this utility script:
+Now that you've downloaded all of the data and stored it in your local MongoDB, you have everything you need to generate the entire DCMetroMetrics website. You can generate all of the webpages
+using this utility script:
+
 >
-    python utils/generateAllWebPages.py
+   python utils/generateAllWebPages.py
+
 This will place the webpages in the data/webpages directory.
 
 ### Run the Local Web Server
-> python serverApp.py
+
+>
+    python serverApp.py
 
 Open a web browser and visit http://localhost:8080/. Congratulations on making it this far!
+
 ***
 
 ### Setup your API keys (optional)
@@ -40,6 +56,7 @@ If you are interesting in just working on the website, you can skip this step.
 However, if you want to make contributions to the Elevator App, Escalator App, or HotCar App, you will need to setup an [API Key](API-Keys).
 
 First, you must copy the template keys file keys_default.py into keys.py:
+
 >
     cp dcmetrometrics/keys/keys_default.py dcmetrometrics/keys/keys.py
 
