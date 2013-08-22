@@ -3,9 +3,10 @@ Follow these steps to install DC Metro Metrics locally.
 
 ### Download the source code
 
->
-    git clone git@github.com:LeeMendelowitz/DCMetroMetrics.git
-    cd DCMetroMetrics
+```bash
+git clone git@github.com:LeeMendelowitz/DCMetroMetrics.git
+cd DCMetroMetrics
+```
 
 ### Install Python dependencies
 
@@ -13,9 +14,9 @@ The package dependencies are listed in the [setup.py](https://github.com/LeeMend
 
 You can install these dependencies in one shot:
 
->
-   sudo python setup.py install
-
+```bash
+sudo python setup.py install
+```
 
 ### Install MongoDB
 
@@ -27,23 +28,26 @@ You can download the latest DC Metro Metrics data by running this utility script
 This requires that an instance of [mongod](http://docs.mongodb.org/manual/reference/program/mongod/) daemon process is running locally.
 
 
->
-   python utils/importData.py
+```bash
+python utils/importData.py
+```
 
 
 ### Generate the webpages
 Now that you've downloaded all of the data and stored it in your local MongoDB, you have everything you need to generate the entire DCMetroMetrics website. You can generate all of the webpages
 using this utility script:
 
->
-   python utils/generateAllWebPages.py
+```bash
+python utils/generateAllWebPages.py
+```
 
 This will place the webpages in the data/webpages directory.
 
 ### Run the Local Web Server
 
->
-    python serverApp.py
+```bash
+python serverApp.py
+```
 
 Open a web browser and visit http://localhost:8080/. Congratulations on making it this far!
 
@@ -57,8 +61,9 @@ However, if you want to make contributions to the Elevator App, Escalator App, o
 
 First, you must copy the template keys file keys_default.py into keys.py:
 
->
-    cp dcmetrometrics/keys/keys_default.py dcmetrometrics/keys/keys.py
+```
+cp dcmetrometrics/keys/keys_default.py dcmetrometrics/keys/keys.py
+```
 
 Next, you should update the keys.py file with the keys you'd like to use.
 
