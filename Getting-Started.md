@@ -18,6 +18,8 @@ You can install these dependencies in one shot:
 sudo python setup.py install
 ```
 
+Note: The gevent python package requires the [libevent](http://libevent.org/) library to compile. If this step fails, install the libevent library.
+
 ### Install MongoDB
 
 DC Metro Metrics uses MongoDB as its database. Instructions on installing MongoDB can be found [here](http://docs.mongodb.org/manual/installation/).
@@ -68,4 +70,3 @@ cp dcmetrometrics/keys/keys_default.py dcmetrometrics/keys/keys.py
 Next, you should update the keys.py file with the keys you'd like to use.
 
 For more information, see the [API Keys](API-Keys) page.
-
