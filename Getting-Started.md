@@ -49,7 +49,7 @@ This will place the webpages in the data/webpages directory.
 python serverApp.py
 ```
 
-Open a web browser and visit http://localhost:8080/. Congratulations on making it this far!
+Open a web browser and visit [http://localhost:8080/](http://localhost:8080/). Congratulations on making it this far!
 
 ***
 
