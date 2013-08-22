@@ -18,7 +18,7 @@ You can install these dependencies in one shot:
 sudo python setup.py install
 ```
 
-Note: The gevent python package requires the [libevent](http://libevent.org/) library to compile. If this step fails, install the libevent library.
+Note: The gevent python package requires the [libevent](http://libevent.org/) library to compile. If the gevent installation fails, install the libevent library.
 
 ### Install MongoDB
 
