@@ -1,4 +1,4 @@
-DC Metro Metrics is deployed as a web application on [Openshift](http://www.openshift.com).
+[DC Metro Metrics](http://www.dcmetrometrics.com) is deployed as a web application on [Openshift](http://www.openshift.com).
 Follow these steps to install DC Metro Metrics locally.
 
 ### Download the source code
@@ -34,7 +34,7 @@ python utils/importData.py
 
 
 ### Generate the webpages
-Now that you've downloaded all of the data and stored it in your local MongoDB, you have everything you need to generate the entire DCMetroMetrics website. You can generate all of the webpages
+Now that you've downloaded all of the data and stored it in your local MongoDB, you have everything you need to generate the entire [DC Metro Metrics website](http://www.dcmetrometrics.com). You can generate all of the webpages
 using this utility script:
 
 ```bash
