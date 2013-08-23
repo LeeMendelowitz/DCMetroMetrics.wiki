@@ -4,7 +4,7 @@ Follow these steps to install DC Metro Metrics locally.
 ### Download the source code
 
 ```bash
-git clone git@github.com:LeeMendelowitz/DCMetroMetrics.git
+git clone https://github.com/LeeMendelowitz/DCMetroMetrics.git
 cd DCMetroMetrics
 ```
 
