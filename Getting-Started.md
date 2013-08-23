@@ -8,6 +8,10 @@ git clone git@github.com:LeeMendelowitz/DCMetroMetrics.git
 cd DCMetroMetrics
 ```
 
+### Install libevent
+
+The gevent python package requires the [libevent](http://libevent.org/) library to compile. Install libevent via a package manager or by compiling from source.
+
 ### Install Python dependencies
 
 The package dependencies are listed in the [setup.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/setup.py#L11). 
@@ -17,8 +21,6 @@ You can install these dependencies in one shot:
 ```bash
 sudo python setup.py install
 ```
-
-Note: The gevent python package requires the [libevent](http://libevent.org/) library to compile. If the gevent installation fails, install the libevent library.
 
 ### Install MongoDB
 
@@ -58,7 +60,7 @@ Open a web browser and visit [http://localhost:8080/](http://localhost:8080/). C
 ### Setup your API keys (optional)
 
 This application uses several [API Keys](API-Keys).
-If you are interesting in just working on the website, you can skip this step.
+If you are interesting in only webpage development, you can skip this step.
 However, if you want to make contributions to the Elevator App, Escalator App, or HotCar App, you will need to setup an [API Key](API-Keys).
 
 First, you must copy the template keys file keys_default.py into keys.py:
