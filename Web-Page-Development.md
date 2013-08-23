@@ -32,9 +32,10 @@ Each webpage has a single entry in the webpages collection. These fields are req
 * **class**: The class of the webpage. The "home" class comprises only the home page, but the "escalator" class comprises 588 webpages, one for each escalator.
 * **forceUpdate**: A boolean flag which indicates whether the WebPageGenerator should regenerate this webpage in the next tick.
 * **lastUpdateTime**: The last time the webpage was generated. Time is in UTC.
-See the [database schema](Database-Schema) webpages collection for more information.
 
 The webpage doc can contain additional fields, which depend on class. For example, documents for webpages of class "escalator" also have a field "escalator_id".
+
+See the [database schema](Database-Schema) webpages collection for additional information.
 
 ### Page generators
 
@@ -53,5 +54,13 @@ def genHomePage(doc, dbg):
 ```
 
 The call to ```makePage('home')``` uses the home.tpl bottle template in the wsgi/views directory to generate the page content, which is then written to the ```$OPENSHIFT_DATA_DIR/webpages/home.html``` file.
+
+The ``makePage`` function also takes optional keyword arguments, which are then passed into the bottle template. For example, the escalator page generator uses this call to set variables which are used in the template:
+
+```python
+content = makePage('elevator', unitId = escUnitShort, escData=escData, statuses=statuses, escSummary=escSummary)
+```
+
+The ```unitId``` is used in an HTML header defined in the [escalator.tpl](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/wsgi/views/escalator.tpl#L13) bottle template.
 
 
