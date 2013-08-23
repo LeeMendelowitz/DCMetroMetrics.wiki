@@ -2,4 +2,4 @@
 
 * **[Getting Started](https://github.com/LeeMendelowitz/DCMetroMetrics/wiki/Getting-Started)**: information on how to download DC Metro Metrics and generate the website on your local machine.
 * **[Applications](https://github.com/LeeMendelowitz/DCMetroMetrics/wiki/Applications)**: read about the different components of the DC Metro Metrics web app.
-* **[Database Schema](Database-Schema)
+* **[Database Schema](Database-Schema)**
