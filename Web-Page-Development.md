@@ -1,6 +1,8 @@
-The [WebPageGenerator](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/dcmetrometrics/web/WebPageGenerator.py) is responsible for periodically updating the webpages of [DC Metro Metrics](http://www.dcmetrometrics.com). The webpages are generated from [bottle templates](http://bottlepy.org/docs/dev/tutorial.html#templates), which are stored in the [wsgi/views](https://github.com/LeeMendelowitz/DCMetroMetrics/tree/master/wsgi/views) directory of the repository. Each webpage has a document in the MongoDB webpages collection. See the [database schema](Database-Schema) for more information.
+* [Overview](Web-Page-Development#Overview)
+* [Adding a New Webpage](Web-Page-Development#adding-a-new-webpage)
+* [Development Workflow](Web-Page-Development#development-workflow)
 
-## Webpages
+## Overview
 
 Each webpage has three components:
 * A document in the MongoDB webpages collection
@@ -62,4 +64,53 @@ content = makePage('elevator', unitId = escUnitShort, escData=escData, statuses=
 ```
 
 The ```unitId``` is used in an HTML header defined in the [escalator.tpl](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/wsgi/views/escalator.tpl#L13) bottle template.
+
+## Adding a new webpage
+
+To add a new webpage to the site:
+
+1. Update the initDB function in [WebPageGenerator.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/dcmetrometrics/web/WebPageGenerator.py) to initialize the database with a new entry for the webpage.
+2. Create a bottle template file in [wsgi/views](https://github.com/LeeMendelowitz/DCMetroMetrics/tree/master/wsgi/views).
+3. Write a page generator function in [WebPageGenerator.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/dcmetrometrics/web/WebPageGenerator.py).
+4. Add the page generator function to the classToPageGenerator dict defined in [WebPageGenerator.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/dcmetrometrics/web/WebPageGenerator.py).
+5. Add a route to the [server.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/dcmetrometrics/web/server.py) file in order to bind an http address to the static html file.
+
+## Development Workflow
+
+This is my development workflow.
+
+1. Open ipython in the DCMetroMetrics directory
+```bash
+cd DCMetroMetrics
+ipython
+```
+
+2. In ipython, setup the testing environment and import the WebPageGenerator module.
+```python
+import test.setup
+# Get a handle to the MongoDB database
+from dcmetrometrics.common import dbGlobals
+dbg = dbGlobals.DBGlobals()
+db = dbg.getDB()
+from dcmetrometrics.web import WebPageGenerator
+```
+
+3. Make any changes to the WebPageGenerator module, bottle templates, or server module.
+
+4. Reload with WebPageGenerator module and generate your new or updated page:
+```python
+reload(WebPageGenerator) # Reload the module code
+WebPageGenerator.reload() # Reload any updated bottle templates.
+doc = ... # Populate doc as necessary
+WebPageGenerator.genXPage(doc, dbg) # Generate the page
+```
+
+5. In another terminal, start the web server.
+```bash
+python serverApp
+```
+
+6. Visit the [http://localhost:8080](http://localhost:8080) to observe your changes.
+
+7. Repeat steps 3-6 as necessary. Note: If you change the server.py file, you will need to restart the web server.
 
