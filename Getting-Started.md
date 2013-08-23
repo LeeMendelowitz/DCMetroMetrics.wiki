@@ -12,6 +12,48 @@ cd DCMetroMetrics
 
 The gevent python package requires the [libevent](http://libevent.org/) library to compile. Install libevent via a package manager or by compiling from source.
 
+###### Mac OS X
+
+With Homebrew:
+
+```bash
+brew update
+brew install libevent
+```
+
+With MacPorts:
+```bash
+sudo port install libevent
+```
+
+###### Debian Linux
+```bash
+sudo apt-get install libevent-dev
+```
+
+### Install MongoDB
+
+DC Metro Metrics uses MongoDB as its database. Instructions on installing MongoDB can be found [here](http://docs.mongodb.org/manual/installation/).
+
+###### Mac OS X
+
+With Homebrew:
+
+```bash
+brew update
+brew install mongodb
+```
+
+With MacPorts:
+```bash
+sudo port install mongodb
+```
+
+###### Debian Linux
+```bash
+sudo apt-get install mongodb
+```
+
 ### Install Python dependencies
 
 The package dependencies are listed in the [setup.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/setup.py#L11). 
@@ -22,10 +64,6 @@ You can install these dependencies in one shot:
 sudo python setup.py install
 ```
 
-### Install MongoDB
-
-DC Metro Metrics uses MongoDB as its database. Instructions on installing MongoDB can be found [here](http://docs.mongodb.org/manual/installation/).
-
 ### Import Data
 
 You can download the latest DC Metro Metrics data by running this utility script.
@@ -35,7 +73,6 @@ This requires that an instance of [mongod](http://docs.mongodb.org/manual/refere
 ```bash
 python utils/importData.py
 ```
-
 
 ### Generate the webpages
 Now that you've downloaded all of the data and stored it in your local MongoDB, you have everything you need to generate the entire [DC Metro Metrics website](http://www.dcmetrometrics.com). You can generate all of the webpages
