@@ -53,7 +53,7 @@ def genHomePage(doc, dbg):
     writeContent(filename, content)
 ```
 
-The call to ```makePage('home')``` uses the home.tpl bottle template in the wsgi/views directory to generate the page content, which is then written to the ```$OPENSHIFT_DATA_DIR/webpages/home.html``` file.
+The call to ```makePage('home')``` uses the [home.tpl](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/wsgi/views/escalator.tpl#L13) bottle template in the wsgi/views directory to generate the page content, which is then written to the ```$OPENSHIFT_DATA_DIR/webpages/home.html``` file.
 
 The ``makePage`` function also takes optional keyword arguments, which are then passed into the bottle template. For example, the escalator page generator uses this call to set variables which are used in the template:
 
@@ -62,5 +62,4 @@ content = makePage('elevator', unitId = escUnitShort, escData=escData, statuses=
 ```
 
 The ```unitId``` is used in an HTML header defined in the [escalator.tpl](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/wsgi/views/escalator.tpl#L13) bottle template.
-
 
