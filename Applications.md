@@ -1,6 +1,5 @@
-DC Metro Metrics is deployed on [Openshift](http://www.openshift.com), which runs [app.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/app.py) as it's main process. 
-
-[app.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/app.py), runs different components of the application as geven [Greenlets](http://www.gevent.org/gevent.html):
+DC Metro Metrics is deployed on [Openshift](http://www.openshift.com), which runs [app.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/app.py) as it's main process.
+This script runs different components of the application as gevent [Greenlets](http://www.gevent.org/gevent.html):
 
 * **Server**: This handles requests over HTTP to serve the [DC Metro Metrics](http://www.dcmetrometrics.com) website.
 
