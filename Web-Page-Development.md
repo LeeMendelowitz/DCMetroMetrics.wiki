@@ -4,10 +4,10 @@
 
 ## Overview
 
-Each webpage has three components:
-* A document in the MongoDB webpages collection
-* A page generator function defined in ```WebPageGenerator.py```
-* A bottle template file defined in ```wsgi/views```.
+Each webpage in DC Metro Metrics typically has these three pieces:
+* A document in the MongoDB webpages collection.
+* A page generator function responsible for generating the web page content.
+* A bottle template file for generating HTML content. A bottle template file is written in HTML with embedded python code, which is then compiled into HTML.
 
 For example, the home page has these definitions:
 
@@ -21,11 +21,12 @@ For example, the home page has these definitions:
 ###### Page generator
 ```python
 def genHomePage(doc, dbg):
-    content = makePage('home')
+    content = makePage('home') # this uses the bottle template file wsgi/view/home.tpl
     filename = 'home.html'
     writeContent(filename, content)
 ```
 ###### Bottle template
+The bottle template file mixes HTML and Python code for generating HTML content.
 See [wsgi/view/home.tpl](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/wsgi/views/home.tpl)
 
 ### MongoDB document
@@ -35,7 +36,7 @@ Each webpage has a single entry in the webpages collection. These fields are req
 * **forceUpdate**: A boolean flag which indicates whether the WebPageGenerator should regenerate this webpage in the next tick.
 * **lastUpdateTime**: The last time the webpage was generated. Time is in UTC.
 
-The webpage doc can contain additional fields, which depend on class. For example, documents for webpages of class "escalator" also have a field "escalator_id".
+The webpage doc can contain additional fields, which depend on the webpage's class. For example, documents for webpages of class "escalator" also have a field "escalator_id".
 
 See the [database schema](Database-Schema) webpages collection for additional information.
 
@@ -102,7 +103,7 @@ from dcmetrometrics.web import WebPageGenerator
 reload(WebPageGenerator) # Reload the module code
 WebPageGenerator.reload() # Reload any updated bottle templates.
 doc = ... # Populate doc as necessary
-WebPageGenerator.genXPage(doc, dbg) # Generate the page
+WebPageGenerator.updatePage(doc, dbg) # Generate the page
 ```
 
 5. In another terminal, start the web server.
@@ -113,4 +114,3 @@ python serverApp
 6. Visit the [http://localhost:8080](http://localhost:8080) to observe your changes.
 
 7. Repeat steps 3-6 as necessary. Note: If you change the server.py file, you will need to restart the web server.
-
