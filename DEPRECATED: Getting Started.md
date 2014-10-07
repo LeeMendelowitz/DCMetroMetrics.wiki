@@ -1,3 +1,5 @@
+# THIS PAGE IS DEPRECATED
+
 [DC Metro Metrics](http://www.dcmetrometrics.com) is deployed as a web application on [Openshift](http://www.openshift.com).
 Follow these steps to install DC Metro Metrics locally.
 
