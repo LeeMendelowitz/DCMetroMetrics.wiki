@@ -1,3 +1,6 @@
+# WARNING: This Wiki Page is Deprecated
+
+
 DC Metro Metrics is deployed on [Openshift](http://www.openshift.com), which runs [app.py](https://github.com/LeeMendelowitz/DCMetroMetrics/blob/master/app.py) as it's main process.
 This script runs different components of the application as gevent [Greenlets](http://www.gevent.org/gevent.html):
 
