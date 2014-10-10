@@ -24,16 +24,40 @@ git clone https://github.com/LeeMendelowitz/DCMetroMetrics.git
 
 In order to develop the website, you'll need to install Node.js (for its npm package manager). It's also recommended that you install Yeoman if you plan on adding components to the site (such as new angular directives or views).
 
-1. Install [Node.js](http://nodejs.org/download/)
-2. Recommended: `npm install -g yo`
-3. Recommended: install the angular-js Yeoman generator: `npm install -g generator-angular`
+-1 Install [Node.js](http://nodejs.org/download/)
+
+-2 Install Yeoman. From the command line:
+
+```
+npm install -g yo
+```
+
+-3 **Recommended**: install the angular-js Yeoman generator:
+
+```
+npm install -g generator-angular
+```
 
 #### Install Dependencies
 
-Next, install grunt dependencies and website dependencies.
+Next, install grunt dependencies and website dependencies. You must by in the client directory:
 
-1. `npm install`. This will install the packages that power grunt from package.json.
-2. `bower install`. This will install the JS libraries and CSS distributions that are used in the website (Boostrap, D3, etc).
+```
+cd DCMetroMetrics/client
+```
+
+
+This will install the packages that power grunt from package.json:
+
+```
+npm install .
+```
+
+This will install the JS libraries and CSS distributions that are used in the website (Boostrap, D3, etc).
+
+```
+bower install .
+```
 
 #### Serve the site ####
 
@@ -77,7 +101,6 @@ yo angular:service myService
 ````
 
 Yeoman will automatically generate the .js files for these angular components, as well as include them in the index.html.
-
 
 
 
