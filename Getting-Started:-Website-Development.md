@@ -14,7 +14,7 @@ The steps below will show you had to install all dependencies necessary to serve
 
 #### Clone Repo
 
-If you have already done so, clone this repository.
+If you haven't already done so, clone this repository.
 
 ```
 git clone https://github.com/LeeMendelowitz/DCMetroMetrics.git
