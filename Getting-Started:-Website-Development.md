@@ -40,7 +40,7 @@ npm install -g generator-angular
 
 #### Install Dependencies
 
-Next, install grunt dependencies and website dependencies. You must by in the client directory:
+Next, install grunt dependencies and website dependencies. You must be in the client directory:
 
 ```
 cd DCMetroMetrics/client
