@@ -81,7 +81,7 @@ Use Bower to install jQuery:
 
 ```
 cd DCMetroMetrics/client
-bower install jquery
+bower install -S jquery
 ```
 
 This will update the bower.json. The next time grunt is run, the jquery.js file will automatically be added to index.html. **There's no need to manully add `<script>...</script>` to index.html when using Bower + grunt.**
