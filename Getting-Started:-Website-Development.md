@@ -26,11 +26,13 @@ In order to develop the website, you'll need to install Node.js (for its npm pac
 
 -1 Install [Node.js](http://nodejs.org/download/)
 
--2 Install Yeoman. From the command line:
+-2 Install Yeoman, grunt, and bower. From the command line:
 
 ```
-npm install -g yo
+npm install -g yo bower grunt-cli gulp
 ```
+
+This may need to be run with `sudo`.
 
 -3 **Recommended**: install the angular-js Yeoman generator:
 
