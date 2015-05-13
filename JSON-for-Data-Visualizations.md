@@ -1,8 +1,8 @@
-Here is a sample of JSON files from the DCMetroMetrics website:
+Here is a sample of JSON files from the DCMetroMetrics website. These can be useful for generating D3 visualizations and provide an alternate data source from those provided on the [data page](http://dcmetrometrics.com/data).
 
 ## Escalators/Elevators
 
-**station_directory.json**: A listing of all escalators/elevators, with a summary of recent and all time performance.
+**Station Directory**: A listing of all escalators/elevators, with a summary of recent and all time performance.
 
 http://www.dcmetrometrics.com/json/station_directory.json 
 
