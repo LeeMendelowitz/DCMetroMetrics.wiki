@@ -1,4 +1,4 @@
-Here is a sample of JSON files from the DCMetroMetrics website. These can be useful for generating D3 visualizations and provide an alternate data source from those provided on the [data page](http://dcmetrometrics.com/data).
+Here is a sample of JSON files from the DCMetroMetrics website. These can be useful for generating D3 visualizations and provide an alternate data source from the CSV files provided on the [data page](http://dcmetrometrics.com/data).
 
 ## Escalators/Elevators
 
